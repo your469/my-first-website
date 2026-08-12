@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error>
+  <Code>NoSuchKey</Code>
+  <Message>The specified key does not exist.</Message>
+  <RequestId>679881B77AD623373735B33B</RequestId>
+  <HostId>hailuo-video.oss-us-east-1.aliyuncs.com</HostId>
+  <Key>moss/prod/2025-01-28-14/video/1738045421511039473-video_watermark_67b8ddf83eccbb3529cbc829d30edde5_340531583003979778.mp4</Key>
+  <EC>0026-00000001</EC>
+  <RecommendDoc>https://api.alibabacloud.com/troubleshoot?q=0026-00000001</RecommendDoc>
+</Error>
